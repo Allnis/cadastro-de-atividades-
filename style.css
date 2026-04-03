@@ -1,0 +1,129 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(to left, #f3ede3, #e4dbc4);
+    margin: 0;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+    color: white;
+    background: linear-gradient(to right, #7b4198, #995eb2);
+    border-radius: 12px;
+    padding: 15px;
+    width: 90%;
+    max-width: 600px;
+    margin: 0 auto 20px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.container {
+    background: #ffffff;
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 25px;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+label {
+    font-size: 14px;
+    display: block;
+    margin-top: 15px;
+    color: #000;
+    font-weight: 500;
+}
+
+input {
+    width: 100%;
+    border: 1px solid #ddd;
+    padding: 12px;
+    border-radius: 10px;
+    margin-top: 5px;
+    transition: 0.2s;
+}
+
+input:focus {
+    border-color: #7b4198;
+    box-shadow: 0 0 5px rgba(#995eb2);
+    outline: none;
+}
+
+button {
+    width: 100%;
+    padding: 14px;
+    background: linear-gradient(to right, #7b4198, #995eb2);
+    color: #333;
+    border: none;
+    border-radius: 12px;
+    margin-top: 20px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    transform: scale(1.02);
+    filter: brightness(0.95);
+}
+
+h2 {
+    margin-top: 30px;
+    color: #333;
+}
+
+/* Tarefas */
+.tarefa {
+    background: #f8f8f8;
+    padding: 15px;
+    border-radius: 12px;
+    margin-top: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: 0.2s;
+}
+
+.tarefa:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+}
+
+.info {
+    max-width: 70%;
+}
+
+.concluida {
+    background: #d4f8d4;
+    text-decoration: line-through;
+    opacity: 0.7;
+}
+
+/* Botões das tarefas */
+.botoes button {
+    margin-left: 5px;
+    padding: 6px 10px;
+    border-radius: 8px;
+    cursor: pointer;
+    border: none;
+    transition: 0.2s;
+}
+
+.btn-concluir {
+    background: #2196F3;
+    color: white;
+}
+
+.btn-concluir:hover {
+    background: #1976d2;
+}
+
+.btn-excluir {
+    background: #e74c3c;
+    color: white;
+}
+
+.btn-excluir:hover {
+    background: #c0392b;
+}
